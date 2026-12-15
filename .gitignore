@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/examples/
+!/examples/*.jpg
+!/raw-gallery/
+!/raw-gallery/SKILL.md
+!/raw-gallery/requirements.txt
+!/raw-gallery/scripts/
+!/raw-gallery/scripts/*.py
