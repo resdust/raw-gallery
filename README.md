@@ -1,6 +1,6 @@
 # RAW Gallery · 通用摄影后期 Skill
 
-[阅读完整修图工作流](raw-gallery/SKILL.md) · [下载 ZIP](https://github.com/resdust/raw-gallery/archive/refs/heads/stella/main.zip) · [可选脚本](raw-gallery/references/tools.md)
+[阅读完整修图工作流](raw-gallery/SKILL.md) · [下载 ZIP](https://github.com/resdust/raw-gallery/archive/refs/heads/main.zip) · [可选脚本](raw-gallery/references/tools.md)
 
 适用于不同相机品牌和手机照片的摄影后期工作流。Agent 逐张选片、读图、精修和复审，按需交付无框照片与双语题注装裱版。
 
@@ -43,7 +43,7 @@
 
 ## 在 Agent 中使用
 
-[下载并解压](https://github.com/resdust/raw-gallery/archive/refs/heads/stella/main.zip)，找到包含 `SKILL.md` 的 `raw-gallery/` 子目录。
+[下载并解压](https://github.com/resdust/raw-gallery/archive/refs/heads/main.zip)，找到包含 `SKILL.md` 的 `raw-gallery/` 子目录。
 
 - **支持 Agent Skills 的客户端**可将该子目录完整复制到所用 Agent 的技能目录，按客户端的方式启用 `raw-gallery`。
 - **能读取文件的 Agent** 可以先阅读 [SKILL.md](raw-gallery/SKILL.md)，再按其中的流程处理照片。可选脚本的相对路径以该文件所在目录为准。
