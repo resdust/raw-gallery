@@ -1,8 +1,16 @@
-# RAW Gallery · 摄影选片、精修与影展装裱
+# RAW Gallery · 通用摄影后期 Skill
 
 [阅读完整修图工作流](raw-gallery/SKILL.md) · [下载 ZIP](https://github.com/resdust/raw-gallery/archive/refs/heads/stella/main.zip) · [可选脚本](raw-gallery/references/tools.md)
 
-让 Agent 按摄影师的工作顺序选片、读图、精修和复审，导出无框照片与双语题注装裱版。
+适用于不同相机品牌和手机照片的摄影后期工作流。Agent 逐张选片、读图、精修和复审，按需交付无框照片与双语题注装裱版。
+
+| 范围 | 说明 |
+| --- | --- |
+| 工作流 | 不限定相机品牌、Agent 或模型。根据素材和本地工具选择处理方式，RAW 先显影，JPEG 等已成像照片直接从原图副本调整。 |
+| 随附脚本 | 当前仅接收 **Sony ARW**，需有可读取且宽高比与原片匹配的内嵌预览。其他格式请使用对应的解码或修图工具。 |
+| 已跑通的组合 | **Sony ARW + Codex + GPT-6.3 Astra**。已完成选片、显影、逐张调色、复审和双版本 JPG 导出。 |
+
+上述组合是实测记录。其他设备、格式和 Agent 组合尚未做同等的端到端验证。
 
 ## 使用效果
 
@@ -38,7 +46,7 @@
 [下载并解压](https://github.com/resdust/raw-gallery/archive/refs/heads/stella/main.zip)，找到包含 `SKILL.md` 的 `raw-gallery/` 子目录。
 
 - **支持 Agent Skills 的客户端**可将该子目录完整复制到所用 Agent 的技能目录，按客户端的方式启用 `raw-gallery`。
-- **能读取文件的 Agent** 可以 先阅读 [SKILL.md](raw-gallery/SKILL.md)，再按其中的流程处理照片。可选脚本的相对路径以该文件所在目录为准。
+- **能读取文件的 Agent** 可以先阅读 [SKILL.md](raw-gallery/SKILL.md)，再按其中的流程处理照片。可选脚本的相对路径以该文件所在目录为准。
 
 示例请求
 
@@ -69,7 +77,7 @@ RAW="$HOME/Pictures/DSC00001.ARW"
 | Pairs | 内部审片用的小样 |
 | originals | 本机原片副本，保留完整元数据，请勿随成片一起公开 |
 
-## 从一组照片中选片
+## 用脚本生成 ARW 选片联系表
 
 ```bash
 .venv/bin/python raw-gallery/scripts/gallery.py "$HOME/Pictures/Sony" "$HOME/raw-contact" --sheet
@@ -81,4 +89,4 @@ RAW="$HOME/Pictures/DSC00001.ARW"
 
 RawPy / LibRaw 用相机白平衡输出 16 位线性数据。NumPy 和 OpenCV 处理亮度曲线、局部明暗、色彩和锐度。机内预览用于估计曝光与全局颜色变换，避免把预览轮廓错位叠回原片。Pillow 输出 JPG，EXIF 缺失的项目留空。输出 JPG 不复制原始 EXIF，但装裱文字会显示日期和设备。
 
-支持带可读预览、宽高比与 RAW 匹配的 Sony ARW。没有专用镜头校正、生成式补画或对焦恢复。使用大文件时请预留内存。交付前请放大检查主体、天空边缘与高光。
+没有专用镜头校正、生成式补画或对焦恢复。使用大文件时请预留内存。交付前请放大检查主体、天空边缘与高光。
