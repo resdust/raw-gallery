@@ -2,50 +2,28 @@
 
 [阅读完整修图工作流](raw-gallery/SKILL.md) · [下载 ZIP](https://github.com/resdust/raw-gallery/archive/refs/heads/stella/main.zip) · [可选脚本](raw-gallery/references/tools.md)
 
-这是一套让 Codex 参与审片和精修的摄影工作方法。它从实际拍摄中遇到的失焦、偏色、轮廓重影和批量调色过度等问题中整理而来。每次面对新照片，都先判断画面，再选择工具。
+让 Agent 按摄影师的工作顺序选片、读图、精修和复审，导出无框照片与双语题注装裱版。
 
-## 作品选集
+## 使用效果
 
-<p align="center">
-  <img src="examples/open-country.jpg" alt="旷野" width="880"><br>
-  <strong>旷野</strong>
-</p>
-
-<p align="center">
-  <img src="examples/sea-mist.jpg" alt="海雾" width="880"><br>
-  <strong>海雾</strong>
-</p>
-
-<p align="center">
-  <img src="examples/in-bud.jpg" alt="含苞" width="450"><br>
-  <strong>含苞</strong>
-</p>
-
-<p align="center">
-  <img src="examples/the-game.jpg" alt="棋局" width="880"><br>
-  <strong>棋局</strong>
-</p>
-
-<p align="center">
-  <img src="examples/sun-and-shadow.jpg" alt="日影" width="880"><br>
-  <strong>日影</strong>
-</p>
-
-<p align="center">
-  <img src="examples/votive-lights.jpg" alt="烛愿" width="450"><br>
-  <strong>烛愿</strong>
-</p>
-
-<p align="center">
-  <img src="examples/intertidal.jpg" alt="潮间" width="880"><br>
-  <strong>潮间</strong>
-</p>
-
-## 装裱效果
-
-《浅礁》来自本项目早期逐张调色的作品集，展示双语标题、留白与拍摄参数排版。
-
-![浅礁 · Shallow Reef，带双语题注的装裱版](examples/frame.jpg)
+<table>
+  <tr>
+    <td align="center" valign="middle" width="50%"><a href="examples/open-country.jpg"><img src="examples/open-country.jpg" alt="旷野" width="380"></a><br>旷野</td>
+    <td align="center" valign="middle" width="50%"><a href="examples/sea-mist.jpg"><img src="examples/sea-mist.jpg" alt="海雾" width="380"></a><br>海雾</td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%"><a href="examples/in-bud.jpg"><img src="examples/in-bud.jpg" alt="含苞" width="178"></a><br>含苞</td>
+    <td align="center" valign="middle" width="50%"><a href="examples/the-game.jpg"><img src="examples/the-game.jpg" alt="棋局" width="380"></a><br>棋局</td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%"><a href="examples/sun-and-shadow.jpg"><img src="examples/sun-and-shadow.jpg" alt="日影" width="380"></a><br>日影</td>
+    <td align="center" valign="middle" width="50%"><a href="examples/votive-lights.jpg"><img src="examples/votive-lights.jpg" alt="烛愿" width="178"></a><br>烛愿</td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%"><a href="examples/intertidal.jpg"><img src="examples/intertidal.jpg" alt="潮间" width="380"></a><br>潮间</td>
+    <td align="center" valign="middle" width="50%"><a href="examples/frame.jpg"><img src="examples/frame.jpg" alt="浅礁 · 双语装裱" width="380"></a><br>浅礁 · 双语装裱</td>
+  </tr>
+</table>
 
 ## 如何处理一组照片
 
@@ -55,17 +33,18 @@
 4. **复审**　去掉边框，同尺寸对照机内预览。主体、色彩或层次退步就回退。原尺寸检查轮廓和焦点，再从整组里淘汰重复画面。
 5. **交付**　从同一张定稿输出无框与双语题注装裱版。文件校验和视觉复审分别记录。
 
-## 安装为 Codex Skill
+## 在 Agent 中使用
 
-从仓库根目录运行下列命令。若已存在同名 Skill，请先检查旧版本。安装后开启新会话。
+[下载并解压](https://github.com/resdust/raw-gallery/archive/refs/heads/stella/main.zip)，找到包含 `SKILL.md` 的 `raw-gallery/` 子目录。
 
-```bash
-skills="${CODEX_HOME:-$HOME/.codex}/skills"
-mkdir -p "$skills"
-test ! -e "$skills/raw-gallery" && cp -R raw-gallery "$skills/"
-```
+- **支持 Agent Skills 的客户端**可将该子目录完整复制到所用 Agent 的技能目录，按客户端的方式启用 `raw-gallery`。
+- **能读取文件的 Agent** 可以 先阅读 [SKILL.md](raw-gallery/SKILL.md)，再按其中的流程处理照片。可选脚本的相对路径以该文件所在目录为准。
 
-> $raw-gallery 请先看这批照片的机内预览，选出值得精修的作品。保留自然浓郁的色彩，逐张判断哪里值得动，修完后和原片对照，导出无框和装裱两套。
+示例请求
+
+> 请使用 raw-gallery，先看这组照片的机内预览，选出值得精修的作品。保留自然浓郁的色彩，逐张判断哪里值得调整。修完后和原片对照，导出无框和装裱两套。
+
+视觉审片需要 Agent 能查看图片。直接交付成片还需要本地文件权限和可用的修图工具。
 
 ## 可选工具 · 用脚本试一张 Sony ARW
 
@@ -102,4 +81,4 @@ RAW="$HOME/Pictures/DSC00001.ARW"
 
 RawPy / LibRaw 用相机白平衡输出 16 位线性数据。NumPy 和 OpenCV 处理亮度曲线、局部明暗、色彩和锐度。机内预览用于估计曝光与全局颜色变换，避免把预览轮廓错位叠回原片。Pillow 输出 JPG，EXIF 缺失的项目留空。输出 JPG 不复制原始 EXIF，但装裱文字会显示日期和设备。
 
-支持带可读预览、宽高比与 RAW 匹配的 Sony ARW。没有专用镜头校正、生成式补画或对焦恢复。使用大文件时请预留内存。交付前请放大检查主体、天空边缘与高光。选集取自逐张调整后的成片，仓库仅收录缩小版，不含原始 ARW。
+支持带可读预览、宽高比与 RAW 匹配的 Sony ARW。没有专用镜头校正、生成式补画或对焦恢复。使用大文件时请预留内存。交付前请放大检查主体、天空边缘与高光。
