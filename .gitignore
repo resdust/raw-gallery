@@ -8,3 +8,5 @@
 !/raw-gallery/requirements.txt
 !/raw-gallery/scripts/
 !/raw-gallery/scripts/*.py
+!/raw-gallery/references/
+!/raw-gallery/references/*.md
