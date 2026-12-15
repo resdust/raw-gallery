@@ -98,7 +98,9 @@ test ! -e "$skills/raw-gallery" && cp -R raw-gallery "$skills/"
 
 ## 装裱效果
 
-![长岸，带双语题注的装裱版](examples/frame.jpg)
+《浅礁》来自本项目早期逐张调色的作品集，展示双语标题、留白与拍摄参数排版。
+
+![浅礁 · Shallow Reef，带双语题注的装裱版](examples/frame.jpg)
 
 ## 处理方式与边界
 
